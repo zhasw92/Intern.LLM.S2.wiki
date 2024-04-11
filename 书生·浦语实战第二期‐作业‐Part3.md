@@ -15,6 +15,7 @@
 
 通过观看这个视频，我对“茴香豆”这一智能助手的功能和优势有了更深入的了解。它的设计理念和算法pipeline对于提升群聊体验和解答技术问题非常有帮助。同时，低成本的部署方式使得更多的个人和组织能够利用这一工具，无需大量的技术投入。
 这种易于使用且高效的智能助手，无疑将推动人工智能在日常生活中的应用，提高人们的沟通效率和解决问题的能力。
+#### 测试智能助理
 ![image](https://github.com/zhasw92/Intern.LLM.S2/assets/165550753/24d2c667-09b2-4078-9234-6114c9dc40ea)
 ![image](https://github.com/zhasw92/Intern.LLM.S2/assets/165550753/62f20bfe-4c8c-4348-8b48-1877aca288ea)
 ![image](https://github.com/zhasw92/Intern.LLM.S2/assets/165550753/67d97713-775e-43e1-aa0f-6b4e883fd291)
